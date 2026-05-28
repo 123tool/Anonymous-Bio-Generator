@@ -1,0 +1,17 @@
+{
+  "name": "anonymous-bio-generator",
+  "version": "1.0.0",
+  "description": "Professional tool to clone and generate anonymous valid biographies worldwide",
+  "main": "src/cli.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/cli.js"
+  },
+  "keywords": ["bio", "generator", "anonymity", "osint", "clone", "profile"],
+  "author": "SPY-E",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "inquirer": "^9.2.15"
+  }
+}
