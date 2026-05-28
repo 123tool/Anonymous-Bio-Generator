@@ -13,9 +13,11 @@ Alat CLI profesional berbasis Node.js yang dirancang khusus untuk mengkloning da
 ## Panduan Instalasi
 
 ​1. Prasyarat
+
 ​Pastikan sistem Anda sudah terinstal Node.js (Versi 16 atau lebih tinggi direkomendasikan).
 
 ​2. Langkah Instalasi
+
   1. Ekstrak atau buat folder proyek sesuai dengan struktur di atas.
   2. Buka terminal atau command prompt di dalam direktori proyek tersebut.
   3. Jalankan perintah berikut untuk menginstal semua dependensi package :
@@ -23,10 +25,11 @@ Alat CLI profesional berbasis Node.js yang dirancang khusus untuk mengkloning da
      npm install
 
 3. Menjalankan Alat
+
 ​Untuk memulai aplikasi generator, jalankan perintah :
    ```
    npm start
-
+```
 
 ## Contoh Penggunaan di CLI
 - ​Jalankan `npm start`.
