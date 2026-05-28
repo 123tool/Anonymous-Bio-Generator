@@ -24,7 +24,7 @@ Alat CLI profesional berbasis Node.js yang dirancang khusus untuk mengkloning da
      ```
      npm install
 
-3. Menjalankan Alat
+## Menjalankan Alat
 
 ​Untuk memulai aplikasi generator, jalankan perintah :
    ```
